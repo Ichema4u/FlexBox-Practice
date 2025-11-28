@@ -1,0 +1,71 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.containermain {
+  height: 100vh;
+  width: 100%;
+  color: bisque;
+  display: flex;
+  background-color: bisque;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.innercontainer1 {
+  background-color: rgb(8, 84, 110);
+  width: fit-content;
+  height: auto;
+  padding: 3rem;
+  color: white;
+}
+
+.innercontainer2 {
+  background-color: rgb(57, 40, 40);
+  width: fit-content;
+  height: auto;
+  padding: 3rem;
+  color: white;
+}
+
+.Outercontainer {
+  background-color: #4a2626;
+  width: 100%;
+  height: auto;
+  padding: 3rem;
+  color: white;
+  padding-top: 7rem;
+  padding-bottom: 7rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.cardcontainer {
+  background-color: #dbcfcf;
+  width: 100%;
+  height: auto;
+  padding: 3rem;
+  color: rgb(91, 8, 133);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.revenuepercentcontainer {
+  display: flex;
+  justify-content: start;
+  width: 100%;
+  height: auto;
+  align-items: center;
+  flex-direction: row;
+}
+.revenuecontainer {
+  background-color: #03421b;
+  padding: 1rem;
+  color: white;
+}
+.percentcontainer {
+  background-color: #4a2626;
+  padding: 1rem;
+  color: white;
+}
